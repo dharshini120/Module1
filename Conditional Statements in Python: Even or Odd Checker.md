@@ -12,7 +12,14 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+      a=int(intput())
+      if a%2 == 0:
+          print("EVEN")
+      else:
+          print("ODD")
 
 ## Output
-
+        10
+        EVEN
 ## Result
+the program was executed successfully and the given number was checked as EVEN or ODD using modulo operator.
